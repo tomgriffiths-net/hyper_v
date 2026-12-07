@@ -1,10 +1,11 @@
 {
-    "id_name": "hyper_v",
+    "id": "hyper_v",
     "name": "Hyper-V manager (Dev)",
-    "version": 2,
+    "version": "1.2.0",
     "author": "tom",
     "description": "",
-    "dependencies": {
-        "is_admin":1
-    }
+    "dependencies": [],
+    "operatingSystems": [
+        "windows"
+    ]
 }
