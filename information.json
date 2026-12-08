@@ -1,11 +1,14 @@
 {
     "id": "hyper_v",
-    "name": "Hyper-V manager (Dev)",
     "version": "1.2.0",
     "author": "tom",
-    "description": "",
+    "name": "Hyper-V manager (Dev)",
     "dependencies": [],
+    "minCliVersion": "2.2.0",
+    "minPhpVersion": "8.3.0",
     "operatingSystems": [
         "windows"
-    ]
+    ],
+    "architectures": [],
+    "description": ""
 }
